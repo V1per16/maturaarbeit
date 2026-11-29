@@ -24,7 +24,7 @@
 		- ##### Wie Technik im Kampfsport trainiert wird
 		- ##### Schattenboxen, Pratzen, Sandsack und Sparring
 		- ##### Wieso Wiederholung und Feedback wichtig sind
-	- [ ] 4.3.4 Beweglichkeitstraining
+	- [x] 4.3.4 Beweglichkeitstraining
 		- ##### Statisches und dynamisches Dehnen
 	- [ ] 4.3.5 Trainingsplanung vor einem Wettkampf
 - ### 4.4 Messmethoden
