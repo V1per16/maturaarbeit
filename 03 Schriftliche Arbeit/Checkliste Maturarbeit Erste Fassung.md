@@ -28,7 +28,7 @@
 		- ##### Statisches und dynamisches Dehnen
 	- [x] 4.3.5 Trainingsplanung vor einem Wettkampf
 - ### 4.4 Messmethoden
-	- [ ] 4.4.1 Gütekriterien von Messungen
+	- [x] 4.4.1 Gütekriterien von Messungen
 		- ##### Objektivität, Reliabilität und Validität
 	- [ ] 4.4.2 Smartwatch
 		- ##### Wie und wie genau die Uhr misst 
