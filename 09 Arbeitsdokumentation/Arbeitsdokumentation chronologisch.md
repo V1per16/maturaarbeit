@@ -28,5 +28,7 @@
 	- ##### Nach den Herbstferien
 		- Grosse Teile der Theorie geschrieben
 	- ##### Probekapitel Theorie abgegeben
-	- Danach Struktur der gesamten Arbeit genauer gestaltet und verbessert (u.a. auch die Theorie teile)
-		- 
+	- ##### Besprechung des Probekapitels
+	- Danach Verbe
+	- Struktur der gesamten Arbeit genauer gestaltet und verbessert (u.a. auch die Theorie teile)
+		- zb. Trainingsmethoden im Kampfsport hinzugefügt und Messmethoden von 5. auf 4. verschoben und verfeinert
