@@ -25,3 +25,8 @@
 	- #### In den Herbstferien
 		- Begonnen den Theorieteil zu schreiben
 		- Grobe Struktur der Theorie - angefangen grobe Teile der Kapitel zu schreiben
+	- ##### Nach den Herbstferien
+		- Grosse Teile der Theorie geschrieben
+	- ##### Probekapitel Theorie abgegeben
+	- Danach Struktur der gesamten Arbeit genauer gestaltet und verbessert (u.a. auch die Theorie teile)
+		- 
