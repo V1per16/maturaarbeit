@@ -29,6 +29,6 @@
 		- Grosse Teile der Theorie geschrieben
 	- ##### Probekapitel Theorie abgegeben
 	- ##### Besprechung des Probekapitels
-	- Danach Verbe
+	- Danach Verbesserungen gemacht anhand der Vorschläge
 	- Struktur der gesamten Arbeit genauer gestaltet und verbessert (u.a. auch die Theorie teile)
 		- zb. Trainingsmethoden im Kampfsport hinzugefügt und Messmethoden von 5. auf 4. verschoben und verfeinert
