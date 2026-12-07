@@ -51,7 +51,7 @@
 	- [ ] 5.1.4 Anpassungen während der Vorbereitung
 		- ##### Was habe ich geändert und warum
 - ### 5.2 Messparameter (Methode)
-	- [ ] 5.2.1 Technische Parameter
+	- [x] 5.2.1 Technische Parameter
 		- ##### Videoanalyse
 	- [ ] 5.2.2 Physische Parameter
 		- ##### Körperzusammensetzung
