@@ -39,7 +39,7 @@
 		- ##### Wie die Techniken beurteilt werden und wo die Grenzen liegen
 # 5. Material und Methode (Methoden, Trainings-/Zeitplan)
 - ### 5.1 Eigener Trainingsplan
-	- [ ] 5.1.1 Ausgangslage und Rahmenbedingungen
+	- [x] 5.1.1 Ausgangslage und Rahmenbedingungen
 		- ##### Trainingsstand zu Beginn
 		- ##### Wie viel Zeit und Equipment zur Verfügung stand
 		- ##### Welche Ziele der Plan hatte
