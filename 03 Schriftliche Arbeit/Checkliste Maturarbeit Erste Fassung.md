@@ -43,7 +43,7 @@
 		- ##### Trainingsstand zu Beginn
 		- ##### Wie viel Zeit und Equipment zur Verfügung stand
 		- ##### Welche Ziele der Plan hatte
-	- [ ] 5.1.2 Aufbau einer Trainingswoche
+	- [x] 5.1.2 Aufbau einer Trainingswoche
 		- ##### Welche Einheiten an welchen Tagen mit welchen Schwerpunkten
 	- [ ] 5.1.3 Trainingsinhalte
 		- ##### Für jede Fähigkeit aus 4.3 beschreiben was ich gemacht habe
