@@ -9,7 +9,7 @@
 - ### 4.1 Muay Thai als Sportart
 	- [x] 4.1.1 Muay Thai / K1 Geschichte (evtl. auch Stilveränderungen)
 	- [x] 4.1.2 Technikgrundlagen
-	- [x] 4.1.3 Regelwerk (+ Unterschiede zu K1)
+	- [ ] 4.1.3 Regelwerk (+ Unterschiede zu K1)
 - ### 4.2 Trainingswissenschaft
 	- [x] 4.2.1 Kraft
 	- [x] 4.2.2 Ausdauer
