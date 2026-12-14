@@ -59,7 +59,7 @@
 		- ##### Ausdauer
 		- ##### Beweglichkeit
 - ### 5.3 Zeitlicher Ablauf
-	- [ ] 5.3.1 Phasen der Vorbereitung
+	- [x] 5.3.1 Phasen der Vorbereitung
 		- ##### Phasen vor den Sommerferien vs danach vs direkt vor dem Kampf
 	- [ ] 5.3.2 Messzeitpunkte
 		- ##### Wann welche Messungen stattfanden (+ Komplikationen Schlussmessungen)
