@@ -53,7 +53,7 @@
 - ### 5.2 Messparameter (Methode)
 	- [x] 5.2.1 Technische Parameter
 		- ##### Videoanalyse
-	- [x] 5.2.2 Physische Parameter
+	- [ ] 5.2.2 Physische Parameter
 		- ##### Körperzusammensetzung
 		- ##### Kraft
 		- ##### Ausdauer
