@@ -65,7 +65,7 @@
 		- ##### Wann welche Messungen stattfanden (+ Komplikationen Schlussmessungen)
 # 6. Auswertung / Ergebnisse (Meine Ergebnisse)
 - [ ] 6.1 Technische Entwicklung
-- [ ] 6.2 Körperzusammensetzung
+- [x] 6.2 Körperzusammensetzung
 - [ ] 6.3 Ausdauer / Kraft / Beweglichkeit
 # 7. Interpretation / Diskussion
 - [ ] 7.1 Bezug auf Hypothese
