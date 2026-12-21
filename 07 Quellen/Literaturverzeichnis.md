@@ -1,4 +1,3 @@
-# Literaturverzeichnis
 
 Stand: 21.12.2026 – abgeglichen mit `Theorie Versionen/Maturarbeit.docx` (Stand 21.12.2026, 17:45) und den Firefox-Tabgruppen.
 Enthält nur Quellen, die in Firefox offen sind **und** im Word-Dokument zitiert werden. Format nach den Fachinternen Richtlinien MA Sport (Kap. 6), alphabetisch nach Erstautor:in.
