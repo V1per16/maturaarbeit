@@ -68,10 +68,9 @@
 - [x] 4.2 Ausdauer / Kraft / Beweglichkeit
 - [ ] 4.3 Körperzusammensetzung
 # 5. Interpretation / Diskussion
-- [ ] 5.1 Bezug auf Hypothese
-- [ ] 5.2 Rückblick auf die Fragestellung
-- [ ] 5.3 Bewertung des eigenen Trainingsplans
-- [ ] 5.4 Genauigkeit, Fehlermöglichkeiten, Limitationen
+- [ ] 5.1 Überprüfung der Hypothesen
+- [ ] 5.2 Vergleich des Trainings mit der Fachliteratur
+- [ ] 5.3 Messgenauigkeit, Fehlerquellen und Limitationen
 # 6. Schlusswort
 # 7. Danksagung
 # 8. Literatur-/Quellenverzeichnis
