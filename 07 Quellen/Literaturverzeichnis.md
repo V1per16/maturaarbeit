@@ -9,6 +9,7 @@ Zugriffsdatum bei Internetquellen = Datum der Prüfung; bei Bedarf durch das Dat
 - Bosquet L, Montpetit J, Arvisais D, Mujika I. Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc 39(8): 1358-1365, 2007. https://doi.org/10.1249/mss.0b013e31806010e0
 - Branco BHM, Franchini E. Developing maximal strength for combat sports athletes. Rev Artes Marciales Asiát 16(1s): 86-132, 2021. https://doi.org/10.18002/rama.v16i1s.7002
 - Cai P, Liu L, Li H. Dynamic and static stretching on hamstring flexibility and stiffness: A systematic review and meta-analysis. Heliyon 9: e18795, 2023. https://doi.org/10.1016/j.heliyon.2023.e18795
+- Cappai I, Pierantozzi E, Tam E, et al. Physiological responses and match analysis of Muay Thai fighting. Int J Perform Anal Sport 12(3): 507-516, 2012. https://doi.org/10.1080/24748668.2012.11868615 ⚠ kostenloser Volltext noch nicht gefunden
 - Carrier B, Melvin AC, Outwin JR, et al. Wearables for health monitoring: body composition estimates of commercial smartwatch and clinical bioelectrical impedance device. Front Sports Act Living 7: 1644082, 2025. https://doi.org/10.3389/fspor.2025.1644082
 - Cejudo A, Sainz de Baranda P, Ayala F, et al. Assessment of the Range of Movement of the Lower Limb in Sport: Advantages of the ROM-SPORT I Battery. Int J Environ Res Public Health 17(20): 7606, 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7589207/
 - Corcoran D, Climstein M, Whitting J, Del Vecchio L. Impact Force and Velocities for Kicking Strikes in Combat Sports: A Literature Review. Sports 12(3): 74, 2024. https://www.mdpi.com/2075-4663/12/3/74
@@ -36,16 +37,15 @@ Zugriffsdatum bei Internetquellen = Datum der Prüfung; bei Bedarf durch das Dat
 - Wang Z, Wang Y, Gao W, Zhong Y. Effects of tapering on performance in endurance athletes: A systematic review and meta-analysis. PLoS ONE 18(5): e0282838, 2023. https://doi.org/10.1371/journal.pone.0282838
 - WAKO. WAKO Rules v17.4 (Revision 3, 25.10.2022). 2022. ⚠ URL der in Firefox geöffneten PDF noch eintragen (21. Dezember 2026)
 - WBC MuayThai. Championship Rules & Regulations. o. J. https://www.wbcmuaythai.com/rules-regulations (21. Dezember 2026)
-- Wikipedia. K-1. o. J. https://en.wikipedia.org/wiki/K-1 (21. Dezember 2026)
+- Wikipedia. K-1. o. J. https://en.wikipedia.org/wiki/K-1 (21. Dezember 2026) ⚠ nur drin, weil im Word noch «(Wikipedia)» steht
 - Williams AM, Hodges NJ. Effective practice and instruction: A skill acquisition framework for excellence. J Sports Sci 41(9): 833-849, 2023. https://doi.org/10.1080/02640414.2023.2240630
 
 ## Offene Punkte aus dem Abgleich
 
-- **Cappai et al. (2012)** wird in 2.2.2 zitiert, ist aber weder in Firefox noch hier vorhanden → Quelle suchen oder Aussage streichen.
+- **Cappai et al. (2012)** ergänzt (Tab war geschlossen). Volltext-Zugang prüfen.
 - **Vail (2014)** wird nur «zit. nach Dawson» verwendet. Der Artikel (Project MUSE, Open Access) ist in Firefox offen → direkt zitieren wäre möglich (Richtlinie: Sekundärzitat nur, wenn Original nicht auffindbar).
 - **WAKO:** In 2.1 Muay Thai als Sportart.md ist «WAKO Rules v.2, 04.05.2022» verlinkt, in Firefox «v17.4, 25.10.2022». Eine Version wählen und «Chapter 7, Art. 5.3» darin prüfen.
-- **Wikipedia** (K-1) ist laut Projektregeln keine wissenschaftliche Belegquelle; im Text steht nur «(Wikipedia)» ohne Jahr.
+- **Wikipedia:** Im Word steht in 2.1.1 noch «Das erste K-1-Turnier fand 1993 in Tokyo statt (Wikipedia).» → durch andere Quelle ersetzen, dann Eintrag hier löschen.
 - **Rajadamnern** wird im Text genannt, aber ohne Klammerverweis (Rajadamnern Stadium, 2024).
 - **Austin Kickboxing** steht als Fussnote, alle anderen Quellen als Lauftext → Richtlinie verlangt eine einzige Zitierweise.
-- **Mohamad et al.:** im Text 2017 (korrekt laut PDF), Dateiname in «Studien» sagt 2016.
-- **Julio & Franchini:** Die Fusszeile der PDF nennt fälschlich «16(1), 12-22»; die richtigen Seiten sind 10-59.
+- **Julio & Franchini:** Die Fusszeile in der Studien-PDF (nicht in deinem Word) nennt fälschlich «16(1), 12-22»; richtig sind S. 10-59.
