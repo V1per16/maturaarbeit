@@ -41,7 +41,7 @@ Links = deine Versionen aus den Notizen 2.1–2.4. Zugriffsdatum bei Internetque
 
 ## Offene Punkte aus dem Abgleich
 
-- **Cappai et al. (2012)** ergänzt (Tab war geschlossen). Volltext-Zugang prüfen.
+- **Cappai et al. (2012):** nur Abstract gelesen. Werte im Text (20 Kämpfer, ~179 bpm, ~9.7 mmol/L, Fazit) stimmen mit dem Abstract überein. Achtung: Julio & Franchini (2021, S. 20) beschreiben dieselbe Studie als *simulierten* Kampf, der Abstract als echte Wettkämpfe.
 - **WAKO:** Verzeichnis nutzt jetzt deinen Link (v.2, 04.05.2022). In Firefox ist noch v17.4 (25.10.2022) offen → «Chapter 7, Art. 5.3» in v.2 prüfen.
 - **Wikipedia:** bewusst verwendet (keine andere Quelle für das erste K-1-Turnier 1993). Im Text einheitlich als «(Wikipedia, o. J.)» zitieren.
 - **Rajadamnern** wird im Text genannt, aber ohne Klammerverweis (Rajadamnern Stadium, 2024).
