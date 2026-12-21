@@ -1,5 +1,5 @@
 
-Stand: 21.12.2026 – abgeglichen mit `Theorie Versionen/Maturarbeit.docx` (Stand 21.12.2026, 17:45) und den Firefox-Tabgruppen.
+Stand: 21.12.2026 – abgeglichen mit `Theorie Versionen/Maturarbeit.docx`; am 21.12.2026 ins Word (Kap. 8) übernommen und den Firefox-Tabgruppen.
 Enthält nur Quellen, die in Firefox offen sind **und** im Word-Dokument zitiert werden. Format nach den Fachinternen Richtlinien MA Sport (Kap. 6), alphabetisch nach Erstautor:in.
 Links = deine Versionen aus den Notizen 2.1–2.4. Zugriffsdatum bei Internetquellen = Datum der Prüfung; bei Bedarf durch das Datum ersetzen, an dem du die Seite gelesen hast.
 
@@ -43,7 +43,4 @@ Links = deine Versionen aus den Notizen 2.1–2.4. Zugriffsdatum bei Internetque
 ## Offene Punkte aus dem Abgleich
 
 - **Cappai et al. (2012):** nur Abstract gelesen. Werte im Text (20 Kämpfer, ~179 bpm, ~9.7 mmol/L, Fazit) stimmen mit dem Abstract überein. Achtung: Julio & Franchini (2021, S. 20) beschreiben dieselbe Studie als *simulierten* Kampf, der Abstract als echte Wettkämpfe.
-- **Wikipedia:** bewusst verwendet (keine andere Quelle für das erste K-1-Turnier 1993). Im Text einheitlich als «(Wikipedia, o. J.)» zitieren.
-- **Rajadamnern** wird im Text genannt, aber ohne Klammerverweis (Rajadamnern Stadium, 2024).
-- **Austin Kickboxing** steht als Fussnote, alle anderen Quellen als Lauftext → Richtlinie verlangt eine einzige Zitierweise.
 - **Julio & Franchini:** Die Fusszeile in der Studien-PDF (nicht in deinem Word) nennt fälschlich «16(1), 12-22»; richtig sind S. 10-59.
