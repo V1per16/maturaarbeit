@@ -26,6 +26,7 @@ Links = deine Versionen aus den Notizen 2.1–2.4. Zugriffsdatum bei Internetque
 - Maier T, Gross M, Trösch S, et al. Manual Leistungsdiagnostik. Swiss Olympic, 2016. https://handbuch.swissolympic.ch/dam/jcr:b15b191a-eb0d-46e8-b9c0-417b887a440d/Leistungsdiagnostik_Manual_160201_DE.pdf
 - Mehrholz J. Wissenschaft erklärt: Objektivität – Neutral bleiben. ergopraxis 7-8/08: 18, 2008. https://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0030-1261240.pdf
 - Mohamad NI, Chinnasee C, Hemapandha W, et al. Sports Science-Based Research on the Sport of Muay Thai: A Review of the Literature. Walailak J Sci & Tech 14(8): 615-625, 2017. https://wjst.wu.ac.th/index.php/wjst/article/view/2243/705
+- Opolka L. Die 4 Kraftarten im Sport. 2023. https://www.deutschesportakademie.de/blog/kraftarten (21. Dezember 2026)
 - Ouergui I, Hammouda O, Chtourou H, et al. Anaerobic upper and lower body power measurements and perception of fatigue during a kick boxing match. J Sports Med Phys Fitness 53(5): 455-460, 2013. https://pubmed.ncbi.nlm.nih.gov/23903524/
 - Price PC, Jhangiani RS, Chiang IA. Research Methods in Psychology. BCcampus, 2015 (2nd Canadian ed.). https://opentextbc.ca/researchmethods/
 - Rajadamnern Stadium. Ultimate List of Muay Thai Techniques for All Levels. 2024. https://rajadamnern.com/blog/muay-thai-techniques/#Muay_Thai_Techniques_Ultimate_List (21. Dezember 2026)
