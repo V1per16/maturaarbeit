@@ -5,6 +5,7 @@ Links = deine Versionen aus den Notizen 2.1–2.4. Zugriffsdatum bei Internetque
 
 ## Quellen
 
+- Austin Kickboxing & Jiu-Jitsu. The Rise of K-1: The Birth of International Kickboxing Competitions. 2024. https://www.austinkickboxingandjiujitsu.com/the-rise-of-k-1-the-birth-of-international-kickboxing-competitions/ (21. Dezember 2026)
 - Bosquet L, Montpetit J, Arvisais D, Mujika I. Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc 39(8): 1358-1365, 2007. https://www.ovid.com/jnls/acsm-msse/abstract/10.1249/mss.0b013e31806010e0~effects-of-tapering-on-performance-a-meta-analysis?redirectionsource=fulltextview
 - Branco BHM, Franchini E. Developing maximal strength for combat sports athletes. Rev Artes Marciales Asiát 16(1s): 86-132, 2021. https://revistas.unileon.es/index.php/artesmarciales/article/view/7002/5453
 - Cai P, Liu L, Li H. Dynamic and static stretching on hamstring flexibility and stiffness: A systematic review and meta-analysis. Heliyon 9: e18795, 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10407730/
@@ -32,7 +33,6 @@ Links = deine Versionen aus den Notizen 2.1–2.4. Zugriffsdatum bei Internetque
 - Santos JFS, Franchini E. Developing muscle power for combat sports athletes. Rev Artes Marciales Asiát 16(1s): 133-173, 2021. https://revistas.unileon.es/index.php/artesmarciales/article/view/7003/5454
 - Santos-Junior R, Franchini E. Developing strength-endurance for combat sports athletes. Rev Artes Marciales Asiát 16(1s): 174-191, 2021. https://revistas.unileon.es/index.php/artesmarciales/article/view/7004/5455
 - Taylor JA, Ivry RB. The role of strategies in motor learning. Ann N Y Acad Sci 1251: 1-12, 2012. https://pmc.ncbi.nlm.nih.gov/articles/PMC4330992/pdf/nihms662242.pdf
-- The Rise of K-1: The Birth of International Kickboxing Competitions. Austin Kickboxing & Jiu-Jitsu, 2024. https://www.austinkickboxingandjiujitsu.com/the-rise-of-k-1-the-birth-of-international-kickboxing-competitions/ (21. Dezember 2026)
 - Wang Z, Wang Y, Gao W, Zhong Y. Effects of tapering on performance in endurance athletes: A systematic review and meta-analysis. PLoS ONE 18(5): e0282838, 2023. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282838
 - WAKO. WAKO Rules (v.2, 04.05.2022). 2022. https://www.wako.sport/_files/ugd/6445bf_4945eef1b6a649b7bf055956396dace0.pdf (21. Dezember 2026)
 - WBC MuayThai. Championship Rules & Regulations. o. J. https://www.wbcmuaythai.com/rules-regulations (21. Dezember 2026)
