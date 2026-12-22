@@ -66,7 +66,7 @@
 # 4. Auswertung / Ergebnisse (Meine Ergebnisse)
 - [ ] 4.1 Technische Entwicklung
 - [x] 4.2 Ausdauer / Kraft / Beweglichkeit
-- [ ] 4.3 Körperzusammensetzung
+- [x] 4.3 Körperzusammensetzung
 # 5. Interpretation / Diskussion
 - [ ] 5.1 Überprüfung der Hypothesen
 - [ ] 5.2 Vergleich des Trainings mit der Fachliteratur
