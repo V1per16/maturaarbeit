@@ -51,9 +51,9 @@
 	- [ ] 3.1.4 Anpassungen während der Vorbereitung
 		- ##### Was habe ich geändert und warum
 - ### 3.2 Messparameter (Methode)
-	- [ ] 3.2.1 Technische Parameter
+	- [x] 3.2.1 Technische Parameter
 		- ##### Videoanalyse
-	- [ ] 3.2.2 Physische Parameter
+	- [x] 3.2.2 Physische Parameter
 		- ##### Körperzusammensetzung
 		- ##### Kraft
 		- ##### Ausdauer
