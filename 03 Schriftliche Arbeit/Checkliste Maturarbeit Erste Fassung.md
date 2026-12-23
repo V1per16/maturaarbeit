@@ -48,7 +48,7 @@
 	- [x] 3.1.3 Trainingsinhalte
 		- ##### Für jede Fähigkeit aus 2.3 beschreiben was ich gemacht habe
 		- ##### Wo bin ich von den Empfehlungen abgewichen und warum
-	- [ ] 3.1.4 Anpassungen während der Vorbereitung
+	- [x] 3.1.4 Anpassungen während der Vorbereitung
 		- ##### Was habe ich geändert und warum
 - ### 3.2 Messparameter (Methode)
 	- [x] 3.2.1 Technische Parameter
