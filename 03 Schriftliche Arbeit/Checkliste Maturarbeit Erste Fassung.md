@@ -30,7 +30,7 @@
 - ### 2.4 Messmethoden
 	- [x] 2.4.1 Gütekriterien von Messungen
 		- ##### Objektivität, Reliabilität und Validität
-	- [ ] 2.4.2 Smartwatch
+	- [x] 2.4.2 Smartwatch
 		- ##### Wie und wie genau die Uhr misst 
 	- [ ] 2.4.3 Sportmotorische Tests
 		- ##### 1RM-Test, Klimmzug, 5km Lauf, Sit-and-Reach und Spagatwinkel
