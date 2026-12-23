@@ -61,7 +61,7 @@
 - ### 3.3 Zeitlicher Ablauf
 	- [x] 3.3.1 Phasen der Vorbereitung
 		- ##### Phasen vor den Sommerferien vs danach vs direkt vor dem Kampf
-	- [ ] 3.3.2 Messzeitpunkte
+	- [x] 3.3.2 Messzeitpunkte
 		- ##### Wann welche Messungen stattfanden (+ Komplikationen Schlussmessungen)
 # 4. Auswertung / Ergebnisse (Meine Ergebnisse)
 - [ ] 4.1 Technische Entwicklung
