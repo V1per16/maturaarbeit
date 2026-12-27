@@ -4,7 +4,7 @@
 - [x] 1.1 Eigene Informationen / Beweggründe für die Themenwahl
 - [x] 1.2 Beschreibung des Projekts
 - [x] 1.3 Fragestellung und Hypothesen
-- [ ] 1.4 Aufbau der Arbeit
+- [x] 1.4 Aufbau der Arbeit
 # 2. Theorie (Wissenschaft)
 - ### 2.1 Muay Thai als Sportart
 	- [x] 2.1.1 Muay Thai / K1 Geschichte (evtl. auch Stilveränderungen)
