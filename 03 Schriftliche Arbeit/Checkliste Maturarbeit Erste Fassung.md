@@ -32,10 +32,10 @@
 		- ##### Objektivität, Reliabilität und Validität
 	- [x] 2.4.2 Smartwatch
 		- ##### Wie und wie genau die Uhr misst 
-	- [ ] 2.4.3 Sportmotorische Tests
+	- [x] 2.4.3 Sportmotorische Tests
 		- ##### 1RM-Test, Klimmzug, 5km Lauf, Sit-and-Reach und Spagatwinkel
 		- ##### Was sie messen und wie zuverlässig sie sind
-	- [ ] 2.4.4 Videoanalyse
+	- [x] 2.4.4 Videoanalyse
 		- ##### Wie die Techniken beurteilt werden und wo die Grenzen liegen
 # 3. Material und Methode (Methoden, Trainings-/Zeitplan)
 - ### 3.1 Eigener Trainingsplan
