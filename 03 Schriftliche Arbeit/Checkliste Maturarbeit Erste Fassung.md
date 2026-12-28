@@ -68,7 +68,7 @@
 - [x] 4.2 Ausdauer / Kraft / Beweglichkeit
 - [x] 4.3 Körperzusammensetzung
 # 5. Interpretation / Diskussion
-- [ ] 5.1 Überprüfung der Hypothesen
+- [x] 5.1 Überprüfung der Hypothesen
 - [x] 5.2 Vergleich des Trainings mit der Fachliteratur
 - [ ] 5.3 Messgenauigkeit, Fehlerquellen und Limitationen
 # 6. Schlusswort
