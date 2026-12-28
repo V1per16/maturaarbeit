@@ -70,7 +70,7 @@
 # 5. Interpretation / Diskussion
 - [x] 5.1 Überprüfung der Hypothesen
 - [x] 5.2 Vergleich des Trainings mit der Fachliteratur
-- [ ] 5.3 Messgenauigkeit, Fehlerquellen und Limitationen
+- [x] 5.3 Messgenauigkeit, Fehlerquellen und Limitationen
 # 6. Schlusswort
 # 7. Danksagung
 # 8. Literatur-/Quellenverzeichnis
