@@ -64,7 +64,7 @@
 	- [x] 3.3.2 Messzeitpunkte
 		- ##### Wann welche Messungen stattfanden (+ Komplikationen Schlussmessungen)
 # 4. Auswertung / Ergebnisse (Meine Ergebnisse)
-- [ ] 4.1 Technische Entwicklung
+- [x] 4.1 Technische Entwicklung
 - [x] 4.2 Ausdauer / Kraft / Beweglichkeit
 - [x] 4.3 Körperzusammensetzung
 # 5. Interpretation / Diskussion
